@@ -1,0 +1,5 @@
+{
+  "name": "The Control Room: AI Incident Triage",
+  "description": "An agentic RAG-powered pipeline for triaging production incidents with automated runbook retrieval and safety guardrails.",
+  "requestFramePermissions": []
+}
